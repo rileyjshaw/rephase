@@ -1,0 +1,85 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	background: #111;
+	color: #fff;
+	font-family: system-ui, sans-serif;
+}
+
+#app {
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+.drop-prompt {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	text-wrap: balance;
+	padding: 2rem;
+}
+
+.drop-prompt-text {
+	line-height: 1.5;
+	max-width: 360px;
+}
+
+.drop-prompt .corner {
+	position: absolute;
+	width: 60px;
+	height: 60px;
+	border-color: #fff;
+	border-style: solid;
+	border-width: 0;
+}
+
+.drop-prompt .corner-tl {
+	top: 20px;
+	left: 20px;
+	border-top-width: 2px;
+	border-left-width: 2px;
+}
+
+.drop-prompt .corner-tr {
+	top: 20px;
+	right: 20px;
+	border-top-width: 2px;
+	border-right-width: 2px;
+}
+
+.drop-prompt .corner-bl {
+	bottom: 20px;
+	left: 20px;
+	border-bottom-width: 2px;
+	border-left-width: 2px;
+}
+
+.drop-prompt .corner-br {
+	bottom: 20px;
+	right: 20px;
+	border-bottom-width: 2px;
+	border-right-width: 2px;
+}
+
+#app canvas {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	max-width: 90vw;
+	max-height: 90vh;
+	object-fit: contain;
+	cursor: crosshair;
+}
